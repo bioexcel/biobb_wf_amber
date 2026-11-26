@@ -12,6 +12,7 @@ dependencies:
   - plotly
   - jupyterlab=3.6
   - nodejs=16
-  - ipywidgets=7
-  - nglview
-  - simpletraj
+  - molviewspec>=1.8
+  # AmberTools 26 breaks the binder build (mamba clean fails on a dangling bin/amber.conda symlink)
+  # https://github.com/conda-forge/ambertools-feedstock/issues/193
+  - ambertools<26
